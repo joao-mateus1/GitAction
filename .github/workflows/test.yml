@@ -8,4 +8,4 @@ jobs:
 
     steps:
       - name: Mostrar mensagem
-        run: echo "Olá turma, o GitHub Actions funcionou!"
+        run: echo "Olá Joao, o GitHub Actions funcionou!"
